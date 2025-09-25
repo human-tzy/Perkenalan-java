@@ -1,0 +1,36 @@
+  package pkg3_tipedata;
+
+public class Main {
+    public static void main(String[] args) {
+       /*
+        Tipe Data
+        
+        Angka
+            Integer         -> int      -> bilangan bulat
+            floating point  -> float    -> bilangan berkoma
+            double          -> double   -> bilangan berkoma
+        Text
+            string          -> kata / kalimat (halo dek)
+            char            -> karakter (A) (B) (-) (+)
+        bolean
+            bool            -> true/false
+        Variable
+        
+        */
+        //tipe data nama_variable = isi_variable;
+        //tipe data nama_variable;
+        
+        int angka = 40;
+        System.out.println(angka);
+        System.out.println(angka);
+        System.out.println(angka);
+        System.out.println(angka);
+        System.out.println(angka);
+        System.out.println(angka);
+        
+        int umur = 8;
+        System.out.println(umur);
+          
+    }
+    
+}
